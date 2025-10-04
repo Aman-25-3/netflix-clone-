@@ -1,0 +1,292 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins',sans-serif;
+    
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url("assets/images/bg.jpg");
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    height:70vh;
+    position: relative;
+   
+}
+.main.box{
+    width: 70vh;
+    height: 100%;
+   opacity: 0.69;
+   position: absolute;
+   top: 0;
+    background-color:black;
+}
+nav{
+    margin: auto;
+    display: flex;
+   max-width: 60vw;
+    align-items: center;
+  justify-content: space-between;
+  height: 62px;
+}
+nav img{
+    width: 114px;
+    color: red;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+   position: relative;
+   z-index: 10;
+   padding: 5px 10px;
+   border-radius: 4px;
+}
+
+.hero
+{
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 15px;
+    padding: 0 23px;
+}
+    .hero>:first-child{ 
+        font-family: 'poppins',sans-serif;
+        font-size: 40px;
+        font-weight: bolder;
+        text-align: center;
+    }
+    .hero>:nth-child(2){
+        font-size: 20px;
+        font-weight: 600;
+         text-align: center;
+    }
+    .hero>:nth-child(3){
+        font-size: 15px;
+        font-weight: 400;
+         text-align: center;
+    }
+ 
+    .separation{
+        height: 7px;
+        background-color: rgba(133, 3, 3, 0.527);
+        transform:
+      }
+    
+    .btn{
+        padding: 3px 8px;
+        font-weight: 400;
+        color: rgb(8, 8, 8);
+        background-color:rgb(230, 230, 230);
+        border-radius: 4px;
+        border: 1px solid rgba(0, 0, 0, 0.349);
+        cursor: pointer;
+    }
+
+    .btn-red {
+        background-color: rgb(245, 4, 4);
+        color: rgb(255, 254, 254);
+        padding: 8px 24px;
+        font-size: 16px;
+        border-radius: 4px;
+        font-weight: 400;
+    } 
+     
+    .btn-red-sm{
+        background-color: rgb(255, 0, 0);
+        color: rgb(255, 255, 255);
+       
+    }
+     
+    .hero-buttons{
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .main input{
+        padding: 7px 101px 8px 14px;
+        color: white;
+        font-weight: 800;
+        font-size: 12px;
+        background-color:rgba(23, 23, 23,0.7);
+        border: radius 4px; ;
+        border: 1px solid rgba(245, 242, 242, 0.401)a;
+    }
+  
+.trending {
+  background: #000;
+  color: white;
+  padding: 20px;
+}
+
+.trending h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.trending-container {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.trending-container::-webkit-scrollbar {
+  display: none; 
+}
+
+.movie img {
+  width: 150px;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.movie img:hover {
+  transform: scale(1.1);
+}
+.reasons {
+  background: #000;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.reasons h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.reasons-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.reason {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  transition: transform 0.3s;
+}
+
+.reason:hover {
+  transform: translateY(-5px);
+}
+.faq {
+  background: #000;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.faq h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.faq-container {
+  max-width: 800px;
+  margin: auto;
+  text-align: left;
+}
+
+.faq-item {
+  border-bottom: 1px solid #333;
+  margin-bottom: 10px;
+}
+
+.faq-question {
+  width: 100%;
+  background: #303030;
+  color: white;
+  text-align: left;
+  padding: 20px;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.faq-question span {
+  position: absolute;
+  right: 20px;
+  font-size: 24px;
+}
+
+.faq-answer {
+  display: none;
+  padding: 20px;
+  background: #181818;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.hero-buttons2{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+.hero-buttons2 input{
+    padding: 7px 101px 8px 14px;
+    color: white;
+    font-weight: 800;
+    font-size: 12px;
+    background-color:rgba(23, 23, 23,0.7);
+    border: radius 4px; ;
+    border: 1px solid rgba(245, 242, 242, 0.401)a;
+}
+
+  footer {
+  background: #000;
+  color: #757575;
+  padding: 40px 20px;
+  font-size: 14px;
+}
+.questions {
+  color: white;
+  margin-bottom: 20px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-item a {
+  color: white;
+  text-decoration: none;
+  margin-bottom: 12px;
+  transition: color 0.3s ease;
+}
+
+.footer-item a:hover {
+  text-decoration: underline;
+  color: #b3b3b3;
+}
